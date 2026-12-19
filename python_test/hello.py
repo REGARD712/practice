@@ -55,6 +55,9 @@
 # d = float(input("请输入第四个数字："))
 # avg = (a + b + c + d) / 4
 # print(f"平均值：{avg:.2f}")
+# print("a", "b", sep="-") # a-b
+# print("第一行", end="\n\n")        # 输出后多空一行
+# print("第二行")
 
 # 整除是向下取整，不是截断
 # print(7 // 2) # 3
@@ -92,5 +95,27 @@
 # print("hello" == "hello") # True
 
 # 浮点数不要直接用 "==" 运算符比较
-print(0.1 + 0.2) # 0.3
-print(0.1 + 0.2 == 0.3) # False
+# print(0.1 + 0.2) # 0.3
+# print(0.1 + 0.2 == 0.3) # False
+# 方法一：判断误差是否在允许范围内
+# diff = abs((0.1 + 0.2) - 0.3)
+# print(diff < 1e-9) # True
+# 方法二：使用标准库中的math.isclose()函数
+# import math
+# print(math.isclose(0.1 + 0.2, 0.3, rel_tol=1e-9, abs_tol=1e-9)) # True
+
+# round()函数采用银行家舍入法——四舍六入五取偶:小于5舍去，大于5进位，等于5时若后有非零数字进位，若后全零则按前一位奇偶决定（奇进偶舍）
+# print(round(2.5)) # 2
+# print(round(2.6)) # 3
+# print(round(3.5)) # 4
+# print(f"{2.675:.20f}") # 实际存储值2.67499999999999982236
+# print(round(2.675, 2)) # 2.67而不是2.68
+# 涉及金额计算时应使用decimal.Decimal
+
+# 逻辑运算符
+a, b, c = 10, 20 ,30
+print(a<b and b<c) # True
+print(a<b and b>c) # False
+print(a>b or b>c) # False
+print(a<b or b>c) # True
+print(not a<b) # False
