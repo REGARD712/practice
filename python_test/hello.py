@@ -113,9 +113,17 @@
 # 涉及金额计算时应使用decimal.Decimal
 
 # 逻辑运算符
-a, b, c = 10, 20 ,30
-print(a<b and b<c) # True
-print(a<b and b>c) # False
-print(a>b or b>c) # False
-print(a<b or b>c) # True
-print(not a<b) # False
+# a, b, c = 10, 20 ,30
+# print(a<b and b<c) # True
+# print(a<b and b>c) # False
+# print(a>b or b>c) # False
+# print(a<b or b>c) # True
+# print(not a<b) # False
+
+# 链式比较
+# print(10 < 20 < 30) # True
+# print(10 > 20 < 30) # False
+
+# 短路求值
+# print(10 > 20 and 10 / 0 == 1) # False,无报错
+# print(10 < 20 or 10 / 0 == 1) # True,无报错
