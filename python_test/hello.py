@@ -127,3 +127,14 @@
 # 短路求值
 # print(10 > 20 and 10 / 0 == 1) # False,无报错
 # print(10 < 20 or 10 / 0 == 1) # True,无报错
+
+# and/or 返回的是操作数本身而非布尔值
+# print(0 or "默认值") # "默认值"
+# print("已填" or "默认值") # "已填"
+# print(0 and 1) # 0
+# print(1 and 2) # 2
+# name = ""
+# display = name or "匿名用户"
+# print(display) # "匿名用户"
+
+
