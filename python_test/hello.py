@@ -159,3 +159,8 @@
 # a *= 3 # 27
 # a /= 4 # 6.75
 # a //= 5 # 1
+
+# 小练习
+celsius = 37.0
+fahrenheit = celsius * 9 / 5 + 32
+print(f"{fahrenheit:.2f}") # 98.60
