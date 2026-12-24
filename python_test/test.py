@@ -1,0 +1,16 @@
+# age = int(input("请输入年龄:"))
+# if age < 12:
+#     print("儿童票免费")
+#     print("请由成人陪同")
+# print("欢迎参观")
+
+# score = int(input("请输入分数："))
+# if score >= 90:
+#     print("优秀")
+# elif score >= 80:
+#     print("良好")
+# elif score >= 60:
+#     print("及格")
+# else:
+#     print("不及格")
+
