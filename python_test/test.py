@@ -14,3 +14,8 @@
 # else:
 #     print("不及格")
 
+name = input("请输入姓名：")
+if name:
+    print(f"你好，{name}")
+else:
+    print("请先输入姓名")
