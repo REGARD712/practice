@@ -14,8 +14,13 @@
 # else:
 #     print("不及格")
 
-name = input("请输入姓名：")
-if name:
-    print(f"你好，{name}")
-else:
-    print("请先输入姓名")
+# name = input("请输入姓名：")
+# if name:
+#     print(f"你好，{name}")
+# else:
+#     print("请先输入姓名")
+
+# score = int(input("请输入分数："))
+# result = "及格" if score >= 60 else "不及格"
+# print(result)
+
