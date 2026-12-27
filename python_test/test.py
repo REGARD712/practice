@@ -24,3 +24,12 @@
 # result = "及格" if score >= 60 else "不及格"
 # print(result)
 
+# total = 0
+# num = 1
+# while num <= 100:
+#     total += num
+#     num += 1
+# print(total)
+
+# for i in range(1, 11):
+#     print(f"num = {i}")
