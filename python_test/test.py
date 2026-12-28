@@ -33,3 +33,14 @@
 
 # for i in range(1, 11):
 #     print(f"num = {i}")
+
+# a = int(input("请输入一个整数: "))
+# if a != 1:
+#     pass
+# else:
+#     print("你输入的数是1")
+
+# if a == 1:
+#     print("你输入的数是1")
+
+
