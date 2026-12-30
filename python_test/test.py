@@ -95,4 +95,11 @@
 # _, b = get_poiont()
 # print(b)
 
+# result = 1
+# num = 1
+# while num <= 5:
+#     result *= num
+#     num += 1
+# print(result)
+
 
